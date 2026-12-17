@@ -37,7 +37,7 @@ spec:
     spec:
       containers:
       - name: mongodb
-        image: durgaprasad1984/mongodb:1.0.0
+        image: joindevops/mongodb:1.0.0
         ports:
         - containerPort: 27017
           name: web
